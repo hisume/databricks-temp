@@ -1,0 +1,6 @@
+databricks_host  = "https://adb-1234567890123456.10.azuredatabricks.net"
+databricks_token = "dapiXXXXXXXXXXXXXXXX"
+metastore_id     = "00000000-0000-0000-0000-000000000000"
+catalog_name     = "codex_catalog_test"
+catalog_owner    = "data-engineering-group"
+workspace_ids    = [1234567890123456, 2345678901234567]
